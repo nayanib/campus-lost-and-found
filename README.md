@@ -16,3 +16,21 @@ npx expo start -c
 ```
 
 Then scan the QR code with Expo Go.
+
+Output screens:
+
+| Home Screen | Post New Notice | Edit Notice | Delete Confirmation |
+|---|---|---|---|
+| <img src="Output_Screens/Screen_01.jpeg" width="200"> | <img src="Output_Screens/Screen_02.jpeg" width="200"> | <img src="Output_Screens/Screen_03.jpeg" width="200"> | <img src="Output_Screens/Screen_04.jpeg" width="200"> |
+
+Firestore after adding a found item:
+
+<img src="Output_Screens/Screen_05.png" width="600">
+
+Firestore after adding a lost item:
+
+<img src="Output_Screens/Screen_06.png" width="600">
+
+Firestore after changing the lost item to found:
+
+<img src="Output_Screens/Screen_07.png" width="600">
